@@ -1,11 +1,11 @@
 ### Hi there 👋
 
 <!-- daily.dev BOOKMARKS:START -->
-- [A filament theme redesign.](https://daily.dev/posts/yyw8Q60Oh?utm_source=rss&utm_medium=bookmarks&utm_campaign=PnGboN99PhXCxFrWGGg2C)
-- [No title](https://daily.dev/posts/ZY0okfVYx?utm_source=rss&utm_medium=bookmarks&utm_campaign=PnGboN99PhXCxFrWGGg2C)
-- [No title](https://daily.dev/posts/chaBsxgn7?utm_source=rss&utm_medium=bookmarks&utm_campaign=PnGboN99PhXCxFrWGGg2C)
-- [How to Make AI Videos for Beginners | Higgsfield Seedance 2.5 Tutorial](https://daily.dev/posts/jLHR8hjnG?utm_source=rss&utm_medium=bookmarks&utm_campaign=PnGboN99PhXCxFrWGGg2C)
-- [GitHub - agoodway/perplexed: A small Perplexity-style web search, scrape and answer toolkit for Elixir](https://daily.dev/posts/rBmPESEdz?utm_source=rss&utm_medium=bookmarks&utm_campaign=PnGboN99PhXCxFrWGGg2C)
+- [miniPG: a real Postgres in a single binary, used like sqlite3](https://daily.dev/posts/cpFbaYwt5?utm_source=rss&utm_medium=bookmarks&utm_campaign=PnGboN99PhXCxFrWGGg2C)
+- [Developers, CI/CD Is Dead. Welcome to AI Software Factory!](https://daily.dev/posts/ZWTRdNe59?utm_source=rss&utm_medium=bookmarks&utm_campaign=PnGboN99PhXCxFrWGGg2C)
+- [No title](https://daily.dev/posts/Xw8v9aPIE?utm_source=rss&utm_medium=bookmarks&utm_campaign=PnGboN99PhXCxFrWGGg2C)
+- [A fast file manager for Windows and macOS that never freezes](https://daily.dev/posts/tvn5jkGGL?utm_source=rss&utm_medium=bookmarks&utm_campaign=PnGboN99PhXCxFrWGGg2C)
+- [I turned my 8GB laptop into an AI server, and my data doesn&#39;t leave my home network](https://daily.dev/posts/aiBG0eCxT?utm_source=rss&utm_medium=bookmarks&utm_campaign=PnGboN99PhXCxFrWGGg2C)
 <!-- daily.dev BOOKMARKS:END -->
 
 <!--
