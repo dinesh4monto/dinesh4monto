@@ -1,11 +1,11 @@
 ### Hi there 👋
 
 <!-- daily.dev BOOKMARKS:START -->
-- [miniPG: a real Postgres in a single binary, used like sqlite3](https://daily.dev/posts/cpFbaYwt5?utm_source=rss&utm_medium=bookmarks&utm_campaign=PnGboN99PhXCxFrWGGg2C)
-- [Developers, CI/CD Is Dead. Welcome to AI Software Factory!](https://daily.dev/posts/ZWTRdNe59?utm_source=rss&utm_medium=bookmarks&utm_campaign=PnGboN99PhXCxFrWGGg2C)
-- [No title](https://daily.dev/posts/Xw8v9aPIE?utm_source=rss&utm_medium=bookmarks&utm_campaign=PnGboN99PhXCxFrWGGg2C)
-- [A fast file manager for Windows and macOS that never freezes](https://daily.dev/posts/tvn5jkGGL?utm_source=rss&utm_medium=bookmarks&utm_campaign=PnGboN99PhXCxFrWGGg2C)
-- [I turned my 8GB laptop into an AI server, and my data doesn&#39;t leave my home network](https://daily.dev/posts/aiBG0eCxT?utm_source=rss&utm_medium=bookmarks&utm_campaign=PnGboN99PhXCxFrWGGg2C)
+- [Laravel Rust is a new open-source web framework for Rust with routing, models, auth, queues, and Inertia support, compiled into a single binary.](https://daily.dev/posts/utLq0UzUk?utm_source=rss&utm_medium=bookmarks&utm_campaign=PnGboN99PhXCxFrWGGg2C)
+- [5 UX Patterns for Driving Patient Engagement in Healthcare App Design](https://daily.dev/posts/TgR5WKnBK?utm_source=rss&utm_medium=bookmarks&utm_campaign=PnGboN99PhXCxFrWGGg2C)
+- [No title](https://daily.dev/posts/QH4vCDScz?utm_source=rss&utm_medium=bookmarks&utm_campaign=PnGboN99PhXCxFrWGGg2C)
+- [No title](https://daily.dev/posts/8wEjpnHmy?utm_source=rss&utm_medium=bookmarks&utm_campaign=PnGboN99PhXCxFrWGGg2C)
+- [Show HN: ArchLang – floor plans as code, compiled to SVG/DXF/PDF](https://daily.dev/posts/dCaK6zBW1?utm_source=rss&utm_medium=bookmarks&utm_campaign=PnGboN99PhXCxFrWGGg2C)
 <!-- daily.dev BOOKMARKS:END -->
 
 <!--
