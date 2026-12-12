@@ -1,11 +1,11 @@
 ### Hi there 👋
 
 <!-- daily.dev BOOKMARKS:START -->
+- [Kubernetes-native Job Queueing and Scheduling](https://daily.dev/posts/HKE3TSc0T?utm_source=rss&utm_medium=bookmarks&utm_campaign=PnGboN99PhXCxFrWGGg2C)
+- [Building a Multimodal RAG Chatbot with Qwen3 Embedding and FAISS](https://daily.dev/posts/z7DHkVfnp?utm_source=rss&utm_medium=bookmarks&utm_campaign=PnGboN99PhXCxFrWGGg2C)
+- [How to Build an Agentic Home Network Security System with A2A, A2UI, Flutter, Serverpod 4 and Antigravity](https://daily.dev/posts/Ejc3yaTLk?utm_source=rss&utm_medium=bookmarks&utm_campaign=PnGboN99PhXCxFrWGGg2C)
+- [GitHub - backfill-io/backfill: Accounting software that&#39;s actually fast and beautiful. Open-source, self-hosted bookkeeping built with Elixir, Phoenix LiveView, and Ash.](https://daily.dev/posts/nY8FgN9E2?utm_source=rss&utm_medium=bookmarks&utm_campaign=PnGboN99PhXCxFrWGGg2C)
 - [No title](https://daily.dev/posts/rKsf6oTvX?utm_source=rss&utm_medium=bookmarks&utm_campaign=PnGboN99PhXCxFrWGGg2C)
-- [No title](https://daily.dev/posts/k3o4cQu3R?utm_source=rss&utm_medium=bookmarks&utm_campaign=PnGboN99PhXCxFrWGGg2C)
-- [Jane Street: Socratic Tutor](https://daily.dev/posts/SpEEz2tqm?utm_source=rss&utm_medium=bookmarks&utm_campaign=PnGboN99PhXCxFrWGGg2C)
-- [No title](https://daily.dev/posts/oRzmUje86?utm_source=rss&utm_medium=bookmarks&utm_campaign=PnGboN99PhXCxFrWGGg2C)
-- [Tabularis v0.35.0 is out: find and replace in the data grid, Excel &lpar;.xlsx&rpar; export, a run button beside each SQL statement, area, scatter and pie charts, and connection import from JetBrains IDEs. Feedback welcome!](https://daily.dev/posts/CELyv1KS2?utm_source=rss&utm_medium=bookmarks&utm_campaign=PnGboN99PhXCxFrWGGg2C)
 <!-- daily.dev BOOKMARKS:END -->
 
 <!--
