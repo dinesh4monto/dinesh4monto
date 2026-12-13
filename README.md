@@ -1,11 +1,11 @@
 ### Hi there 👋
 
 <!-- daily.dev BOOKMARKS:START -->
-- [Kubernetes-native Job Queueing and Scheduling](https://daily.dev/posts/HKE3TSc0T?utm_source=rss&utm_medium=bookmarks&utm_campaign=PnGboN99PhXCxFrWGGg2C)
-- [Building a Multimodal RAG Chatbot with Qwen3 Embedding and FAISS](https://daily.dev/posts/z7DHkVfnp?utm_source=rss&utm_medium=bookmarks&utm_campaign=PnGboN99PhXCxFrWGGg2C)
-- [How to Build an Agentic Home Network Security System with A2A, A2UI, Flutter, Serverpod 4 and Antigravity](https://daily.dev/posts/Ejc3yaTLk?utm_source=rss&utm_medium=bookmarks&utm_campaign=PnGboN99PhXCxFrWGGg2C)
-- [GitHub - backfill-io/backfill: Accounting software that&#39;s actually fast and beautiful. Open-source, self-hosted bookkeeping built with Elixir, Phoenix LiveView, and Ash.](https://daily.dev/posts/nY8FgN9E2?utm_source=rss&utm_medium=bookmarks&utm_campaign=PnGboN99PhXCxFrWGGg2C)
-- [No title](https://daily.dev/posts/rKsf6oTvX?utm_source=rss&utm_medium=bookmarks&utm_campaign=PnGboN99PhXCxFrWGGg2C)
+- [The hard parts of a transactional outbox in Node.js](https://daily.dev/posts/msV6w9E4G?utm_source=rss&utm_medium=bookmarks&utm_campaign=PnGboN99PhXCxFrWGGg2C)
+- [No title](https://daily.dev/posts/EaAYX1feS?utm_source=rss&utm_medium=bookmarks&utm_campaign=PnGboN99PhXCxFrWGGg2C)
+- [No title](https://daily.dev/posts/ycSAIWMH5?utm_source=rss&utm_medium=bookmarks&utm_campaign=PnGboN99PhXCxFrWGGg2C)
+- [I split my home network into VLANs, and it fixed problems I didn&#39;t know I had](https://daily.dev/posts/xuHiRjyQ0?utm_source=rss&utm_medium=bookmarks&utm_campaign=PnGboN99PhXCxFrWGGg2C)
+- [No title](https://daily.dev/posts/tjK8ruAzf?utm_source=rss&utm_medium=bookmarks&utm_campaign=PnGboN99PhXCxFrWGGg2C)
 <!-- daily.dev BOOKMARKS:END -->
 
 <!--
