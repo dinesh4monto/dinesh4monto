@@ -1,11 +1,11 @@
 ### Hi there 👋
 
 <!-- daily.dev BOOKMARKS:START -->
-- [No title](https://daily.dev/posts/Mv8CygLme?utm_source=rss&utm_medium=bookmarks&utm_campaign=PnGboN99PhXCxFrWGGg2C)
-- [Jellyfin&#39;s biggest weakness is its apps, and these 4 clients fix it](https://daily.dev/posts/srgKkwu5G?utm_source=rss&utm_medium=bookmarks&utm_campaign=PnGboN99PhXCxFrWGGg2C)
-- [No title](https://daily.dev/posts/iZSdVFzcF?utm_source=rss&utm_medium=bookmarks&utm_campaign=PnGboN99PhXCxFrWGGg2C)
-- [How LLMs See a Picture](https://daily.dev/posts/I8DcFvlsu?utm_source=rss&utm_medium=bookmarks&utm_campaign=PnGboN99PhXCxFrWGGg2C)
-- [Ladybird Just Did What Most New Browsers Won&#39;t](https://daily.dev/posts/xBSPEQ9C4?utm_source=rss&utm_medium=bookmarks&utm_campaign=PnGboN99PhXCxFrWGGg2C)
+- [Opensky – The best open-source alternative to OpenAI Skydive](https://daily.dev/posts/WoKpftImI?utm_source=rss&utm_medium=bookmarks&utm_campaign=PnGboN99PhXCxFrWGGg2C)
+- [No title](https://daily.dev/posts/2KuXvprcr?utm_source=rss&utm_medium=bookmarks&utm_campaign=PnGboN99PhXCxFrWGGg2C)
+- [Agentic Harness Engineering &lpar;04&rpar;: The RAG Layer](https://daily.dev/posts/wBecjxizC?utm_source=rss&utm_medium=bookmarks&utm_campaign=PnGboN99PhXCxFrWGGg2C)
+- [7 Repos That Turn Claude Into a Motion Designer](https://daily.dev/posts/6acY2Gaiz?utm_source=rss&utm_medium=bookmarks&utm_campaign=PnGboN99PhXCxFrWGGg2C)
+- [CoilBase: A lightweight Java framework for humans and AI coding agents](https://daily.dev/posts/IfjAehMHU?utm_source=rss&utm_medium=bookmarks&utm_campaign=PnGboN99PhXCxFrWGGg2C)
 <!-- daily.dev BOOKMARKS:END -->
 
 <!--
