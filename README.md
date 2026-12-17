@@ -1,11 +1,11 @@
 ### Hi there 👋
 
 <!-- daily.dev BOOKMARKS:START -->
-- [Opensky – The best open-source alternative to OpenAI Skydive](https://daily.dev/posts/WoKpftImI?utm_source=rss&utm_medium=bookmarks&utm_campaign=PnGboN99PhXCxFrWGGg2C)
-- [No title](https://daily.dev/posts/2KuXvprcr?utm_source=rss&utm_medium=bookmarks&utm_campaign=PnGboN99PhXCxFrWGGg2C)
-- [Agentic Harness Engineering &lpar;04&rpar;: The RAG Layer](https://daily.dev/posts/wBecjxizC?utm_source=rss&utm_medium=bookmarks&utm_campaign=PnGboN99PhXCxFrWGGg2C)
-- [7 Repos That Turn Claude Into a Motion Designer](https://daily.dev/posts/6acY2Gaiz?utm_source=rss&utm_medium=bookmarks&utm_campaign=PnGboN99PhXCxFrWGGg2C)
-- [CoilBase: A lightweight Java framework for humans and AI coding agents](https://daily.dev/posts/IfjAehMHU?utm_source=rss&utm_medium=bookmarks&utm_campaign=PnGboN99PhXCxFrWGGg2C)
+- [Where do you deploy your frontend in 2026?](https://daily.dev/posts/jGxQhgAa9?utm_source=rss&utm_medium=bookmarks&utm_campaign=PnGboN99PhXCxFrWGGg2C)
+- [C# NATS: C# AI and distributed computing](https://daily.dev/posts/sgf2ij76Y?utm_source=rss&utm_medium=bookmarks&utm_campaign=PnGboN99PhXCxFrWGGg2C)
+- [PHP 8.2.37, PHP 8.3.38, PHP 8.4.29, PHP 8.5.14, and PHP 8.6.1 Released!](https://daily.dev/posts/OBwxf6SXr?utm_source=rss&utm_medium=bookmarks&utm_campaign=PnGboN99PhXCxFrWGGg2C)
+- [I gave my local LLM ten years of my Google Takeout data, and it remembered things about me I&#39;d forgotten](https://daily.dev/posts/DqikD7pio?utm_source=rss&utm_medium=bookmarks&utm_campaign=PnGboN99PhXCxFrWGGg2C)
+- [I wrote this after upgrading a legacy Laravel app from 8 to 13 with Claude. The old tests caught what my review missed, so here&#39;s why I still write tests first.](https://daily.dev/posts/5fHwOubEQ?utm_source=rss&utm_medium=bookmarks&utm_campaign=PnGboN99PhXCxFrWGGg2C)
 <!-- daily.dev BOOKMARKS:END -->
 
 <!--
