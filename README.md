@@ -1,11 +1,11 @@
 ### Hi there 👋
 
 <!-- daily.dev BOOKMARKS:START -->
-- [Where do you deploy your frontend in 2026?](https://daily.dev/posts/jGxQhgAa9?utm_source=rss&utm_medium=bookmarks&utm_campaign=PnGboN99PhXCxFrWGGg2C)
-- [C# NATS: C# AI and distributed computing](https://daily.dev/posts/sgf2ij76Y?utm_source=rss&utm_medium=bookmarks&utm_campaign=PnGboN99PhXCxFrWGGg2C)
-- [PHP 8.2.37, PHP 8.3.38, PHP 8.4.29, PHP 8.5.14, and PHP 8.6.1 Released!](https://daily.dev/posts/OBwxf6SXr?utm_source=rss&utm_medium=bookmarks&utm_campaign=PnGboN99PhXCxFrWGGg2C)
-- [I gave my local LLM ten years of my Google Takeout data, and it remembered things about me I&#39;d forgotten](https://daily.dev/posts/DqikD7pio?utm_source=rss&utm_medium=bookmarks&utm_campaign=PnGboN99PhXCxFrWGGg2C)
-- [I wrote this after upgrading a legacy Laravel app from 8 to 13 with Claude. The old tests caught what my review missed, so here&#39;s why I still write tests first.](https://daily.dev/posts/5fHwOubEQ?utm_source=rss&utm_medium=bookmarks&utm_campaign=PnGboN99PhXCxFrWGGg2C)
+- [FOOL: Creating Circus-Themed 3D Animation With Stop-Motion Feel](https://daily.dev/posts/T0kbUDR2w?utm_source=rss&utm_medium=bookmarks&utm_campaign=PnGboN99PhXCxFrWGGg2C)
+- [No title](https://daily.dev/posts/XPqgKbtzJ?utm_source=rss&utm_medium=bookmarks&utm_campaign=PnGboN99PhXCxFrWGGg2C)
+- [OpenBot is now free for personal use - the open-source Grok Bot alternative you can fully customize](https://daily.dev/posts/Xv8GIWl6B?utm_source=rss&utm_medium=bookmarks&utm_campaign=PnGboN99PhXCxFrWGGg2C)
+- [Multi-Agent AI Architecture: Lessons from Agentforce](https://daily.dev/posts/dCAPd5UzU?utm_source=rss&utm_medium=bookmarks&utm_campaign=PnGboN99PhXCxFrWGGg2C)
+- [No title](https://daily.dev/posts/F5S0T4rcD?utm_source=rss&utm_medium=bookmarks&utm_campaign=PnGboN99PhXCxFrWGGg2C)
 <!-- daily.dev BOOKMARKS:END -->
 
 <!--
