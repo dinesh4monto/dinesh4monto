@@ -1,11 +1,11 @@
 ### Hi there 👋
 
 <!-- daily.dev BOOKMARKS:START -->
-- [Debug production during a code freeze with Live Debugger](https://daily.dev/posts/ObbWee3ZD?utm_source=rss&utm_medium=bookmarks&utm_campaign=PnGboN99PhXCxFrWGGg2C)
-- [No title](https://daily.dev/posts/lYusF6Imi?utm_source=rss&utm_medium=bookmarks&utm_campaign=PnGboN99PhXCxFrWGGg2C)
-- [How Anthropic&#39;s engineers turn ideas into AI agents](https://daily.dev/posts/MfPwk24Mj?utm_source=rss&utm_medium=bookmarks&utm_campaign=PnGboN99PhXCxFrWGGg2C)
-- [No title](https://daily.dev/posts/KLVoaShfg?utm_source=rss&utm_medium=bookmarks&utm_campaign=PnGboN99PhXCxFrWGGg2C)
-- [Open Jellykit is the open-source codebase and a static website of 800+ small browser tools for PDFs, images, audio, video, code, data, text, design, calculators, security, business, social, and files. Every tool runs 100% on your device](https://daily.dev/posts/abxIDUUYj?utm_source=rss&utm_medium=bookmarks&utm_campaign=PnGboN99PhXCxFrWGGg2C)
+- [No title](https://daily.dev/posts/49tXqFKvE?utm_source=rss&utm_medium=bookmarks&utm_campaign=PnGboN99PhXCxFrWGGg2C)
+- [Anthropic&#39;s secret Claude Desktop probe is a self-inflicted trust wound](https://daily.dev/posts/x6U2L5UOT?utm_source=rss&utm_medium=bookmarks&utm_campaign=PnGboN99PhXCxFrWGGg2C)
+- [Software Engineering Isn’t Dead; It’s Becoming Agentic!](https://daily.dev/posts/VdorImNq2?utm_source=rss&utm_medium=bookmarks&utm_campaign=PnGboN99PhXCxFrWGGg2C)
+- [No title](https://daily.dev/posts/DlHSSoYWy?utm_source=rss&utm_medium=bookmarks&utm_campaign=PnGboN99PhXCxFrWGGg2C)
+- [Tailremote, a WebRTC desktop streaming that fits on a floppy](https://daily.dev/posts/UXcrV1jtw?utm_source=rss&utm_medium=bookmarks&utm_campaign=PnGboN99PhXCxFrWGGg2C)
 <!-- daily.dev BOOKMARKS:END -->
 
 <!--
