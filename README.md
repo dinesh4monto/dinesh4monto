@@ -1,11 +1,11 @@
 ### Hi there 👋
 
 <!-- daily.dev BOOKMARKS:START -->
-- [No title](https://daily.dev/posts/kMEmQVpb6?utm_source=rss&utm_medium=bookmarks&utm_campaign=PnGboN99PhXCxFrWGGg2C)
-- [10 engineering management predictions for 2027](https://daily.dev/posts/7x6mlLA1q?utm_source=rss&utm_medium=bookmarks&utm_campaign=PnGboN99PhXCxFrWGGg2C)
-- [9 PHP libraries, up to 59% less run time](https://daily.dev/posts/hAPfQqLS6?utm_source=rss&utm_medium=bookmarks&utm_campaign=PnGboN99PhXCxFrWGGg2C)
-- [No title](https://daily.dev/posts/49tXqFKvE?utm_source=rss&utm_medium=bookmarks&utm_campaign=PnGboN99PhXCxFrWGGg2C)
-- [Anthropic&#39;s secret Claude Desktop probe is a self-inflicted trust wound](https://daily.dev/posts/x6U2L5UOT?utm_source=rss&utm_medium=bookmarks&utm_campaign=PnGboN99PhXCxFrWGGg2C)
+- [json-mapper: Maps JSON data to strongly typed PHP DTOs](https://daily.dev/posts/53V5tx1L0?utm_source=rss&utm_medium=bookmarks&utm_campaign=PnGboN99PhXCxFrWGGg2C)
+- [Verifying a TLS Certificate Signature, Step by Step: Part 2](https://daily.dev/posts/FR3bHD5T2?utm_source=rss&utm_medium=bookmarks&utm_campaign=PnGboN99PhXCxFrWGGg2C)
+- [Google says attacker copied code from Gemini 4 Hydrogen and Carbon](https://daily.dev/posts/PBP4svfh9?utm_source=rss&utm_medium=bookmarks&utm_campaign=PnGboN99PhXCxFrWGGg2C)
+- [AI Badger 0.9.4: Explore your codebase before working with AI](https://daily.dev/posts/u8pBRPBij?utm_source=rss&utm_medium=bookmarks&utm_campaign=PnGboN99PhXCxFrWGGg2C)
+- [Introducing the Cloud TPU Backend for vLLM-Omni: Image and Video Generation](https://daily.dev/posts/iRT1KIgcb?utm_source=rss&utm_medium=bookmarks&utm_campaign=PnGboN99PhXCxFrWGGg2C)
 <!-- daily.dev BOOKMARKS:END -->
 
 <!--
