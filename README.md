@@ -1,11 +1,11 @@
 ### Hi there 👋
 
 <!-- daily.dev BOOKMARKS:START -->
-- [json-mapper: Maps JSON data to strongly typed PHP DTOs](https://daily.dev/posts/53V5tx1L0?utm_source=rss&utm_medium=bookmarks&utm_campaign=PnGboN99PhXCxFrWGGg2C)
-- [Verifying a TLS Certificate Signature, Step by Step: Part 2](https://daily.dev/posts/FR3bHD5T2?utm_source=rss&utm_medium=bookmarks&utm_campaign=PnGboN99PhXCxFrWGGg2C)
-- [Google says attacker copied code from Gemini 4 Hydrogen and Carbon](https://daily.dev/posts/PBP4svfh9?utm_source=rss&utm_medium=bookmarks&utm_campaign=PnGboN99PhXCxFrWGGg2C)
-- [AI Badger 0.9.4: Explore your codebase before working with AI](https://daily.dev/posts/u8pBRPBij?utm_source=rss&utm_medium=bookmarks&utm_campaign=PnGboN99PhXCxFrWGGg2C)
-- [Introducing the Cloud TPU Backend for vLLM-Omni: Image and Video Generation](https://daily.dev/posts/iRT1KIgcb?utm_source=rss&utm_medium=bookmarks&utm_campaign=PnGboN99PhXCxFrWGGg2C)
+- [No title](https://daily.dev/posts/4aERxcqQE?utm_source=rss&utm_medium=bookmarks&utm_campaign=PnGboN99PhXCxFrWGGg2C)
+- [No title](https://daily.dev/posts/uVBIoSMQU?utm_source=rss&utm_medium=bookmarks&utm_campaign=PnGboN99PhXCxFrWGGg2C)
+- [No title](https://daily.dev/posts/ghu67U070?utm_source=rss&utm_medium=bookmarks&utm_campaign=PnGboN99PhXCxFrWGGg2C)
+- [80 problems around the Earth](https://daily.dev/posts/SdC0kXX3a?utm_source=rss&utm_medium=bookmarks&utm_campaign=PnGboN99PhXCxFrWGGg2C)
+- [Qwen4 runs on your old laptop. Check who packaged it.](https://daily.dev/posts/PkSSOctz6?utm_source=rss&utm_medium=bookmarks&utm_campaign=PnGboN99PhXCxFrWGGg2C)
 <!-- daily.dev BOOKMARKS:END -->
 
 <!--
