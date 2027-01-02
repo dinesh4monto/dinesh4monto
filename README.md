@@ -5,7 +5,7 @@
 - [No title](https://daily.dev/posts/uVBIoSMQU?utm_source=rss&utm_medium=bookmarks&utm_campaign=PnGboN99PhXCxFrWGGg2C)
 - [No title](https://daily.dev/posts/ghu67U070?utm_source=rss&utm_medium=bookmarks&utm_campaign=PnGboN99PhXCxFrWGGg2C)
 - [80 problems around the Earth](https://daily.dev/posts/SdC0kXX3a?utm_source=rss&utm_medium=bookmarks&utm_campaign=PnGboN99PhXCxFrWGGg2C)
-- [Qwen4 runs on your old laptop. Check who packaged it.](https://daily.dev/posts/PkSSOctz6?utm_source=rss&utm_medium=bookmarks&utm_campaign=PnGboN99PhXCxFrWGGg2C)
+- [Qwen4 is local AI&#39;s new darling. Check who packaged yours.](https://daily.dev/posts/PkSSOctz6?utm_source=rss&utm_medium=bookmarks&utm_campaign=PnGboN99PhXCxFrWGGg2C)
 <!-- daily.dev BOOKMARKS:END -->
 
 <!--
